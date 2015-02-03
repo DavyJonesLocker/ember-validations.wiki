@@ -1,0 +1,1 @@
+* [How can I disable automatic validation?](automatic-validation)
